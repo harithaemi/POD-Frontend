@@ -1,16 +1,72 @@
-# React + Vite
+# POD – Proof of Delivery Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Description
+A web application for managing delivery records. Drivers can submit POD details and invoice images, while administrators can review, verify or reject submissions.
 
-Currently, two official plugins are available:
+## Features
+- User registration, login and email verification.
+- Role-based access for drivers and admins.
+- Create and view POD records.
+- Upload invoice images.
+- Admin verification and rejection.
+- Search and filter delivery records.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Technologies
+- React.js, Vite, JavaScript, Axios
+- Node.js, Express.js
+- MongoDB, Mongoose
+- JWT, Bcrypt
+- Cloudinary, Resend
 
-## React Compiler
+## Live Demo
+- Frontend: https://podinvoice.netlify.app/
+- Backend: https://pod-backend-ljfi.onrender.com/
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## GitHub
+- Frontend: https://github.com/harithaemi/POD-Frontend.git
+- Backend: https://github.com/harithaemi/POD-Backend.git
+- 
+## Architecture
+React frontend communicates with Express REST APIs using Axios. MongoDB stores application data, Cloudinary stores invoice images, and Resend handles email verification.
 
-## Expanding the ESLint configuration
+## Installation
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+npm install
+npm run dev
+```
+
+Create a `.env` file:
+
+```env
+VITE_API_URL=http://localhost:5000
+```
+
+## Screenshots
+### Login Page
+(screenshots/Login.png)
+
+### Driver Dashboard
+(screenshots/driver-dashboard.png)
+
+### Create POD
+(screenshots/Form.png)
+
+### Admin Dashboard
+[dark mode](screenshots/AdminUI.png)
+[default mode](screenshots/adminBright.png)
+
+
+
+## Code0 – AI Development Experience
+
+I used the Code0 VS Code extension for the following tasks:
+
+1. **Dependency checking:** Identified packages with available updates. Verified versions using npm commands.
+2. **GitHub commands:** Received guidance on Git commands. Verified successful commits and pushes on GitHub.
+3. **Package installation:** Used Code0 to identify required packages. Verified installations through `package.json` and application testing.
+
+I independently verified its suggestions before applying them.
+
+## Author
+Haritha Manoj
